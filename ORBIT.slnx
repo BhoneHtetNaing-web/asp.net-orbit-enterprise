@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ORBIT.API/ORBIT.API.csproj" />
+  <Project Path="ORBIT.Application/ORBIT.Application.csproj" />
+  <Project Path="ORBIT.Domain/ORBIT.Domain.csproj" />
+  <Project Path="ORBIT.Infrastructure/ORBIT.Infrastructure.csproj" />
+</Solution>
